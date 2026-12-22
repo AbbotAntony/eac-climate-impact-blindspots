@@ -1,0 +1,4 @@
+source,deaths,injured,affected,homeless,displaced,damage_usd_adj
+EM-DAT,0.79,0.28,0.91,0.14,0.0,0.04
+ROUGE,0.48,0.3,0.93,0.33,0.61,0.0
+Wikimpacts,0.7,0.3,0.43,0.47,0.3,0.07

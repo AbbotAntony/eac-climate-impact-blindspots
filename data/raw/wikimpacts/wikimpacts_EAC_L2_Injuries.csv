@@ -1,0 +1,10 @@
+Event_ID,Administrative_Areas_Norm,Administrative_Areas_GID,Administrative_Areas_Type,Start_Date_Day,Start_Date_Month,Start_Date_Year,End_Date_Day,End_Date_Month,End_Date_Year,Num_Min,Num_Max,Num_Approx
+yP9IY0I,['Democratic Republic of the Congo'],[['COD']],['administrative:country'],12.0,12.0,2022.0,13.0,12.0,2022.0,0.0,0.0,0
+8zmte7i,['Rwanda'],[['RWA']],['administrative:country'],,,2022.0,,,2022.0,37.0,37.0,0
+asLOpCW,['Rwanda'],[['RWA']],['administrative:country'],,,2020.0,,,2020.0,13.0,13.0,0
+asLOpCW,['Democratic Republic of the Congo'],[['COD']],['administrative:country'],,4.0,2016.0,,4.0,2017.0,200.0,200.0,0
+lUuROcE,['Uganda'],[['UGA']],['administrative:country'],,2.0,2018.0,,,,2000.0,2000.0,0
+chZmoFg,['Tanzania'],[['TZA']],['administrative:country'],,,2016.0,,,2016.0,0.0,0.0,0
+eSbCOXU,['Kenya'],[['KEN']],['administrative:country'],18.0,4.0,2024.0,,,,188.0,188.0,0
+eSbCOXU,['Tanzania'],[['TZA']],['administrative:country'],18.0,4.0,2024.0,,,,250.0,250.0,0
+HBVPVdI,['Tanzania'],[['TZA']],['administrative:country'],4.0,3.0,2015.0,,,,82.0,82.0,0

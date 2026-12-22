@@ -1,0 +1,15 @@
+Event_ID,Administrative_Areas_Norm,Administrative_Areas_GID,Administrative_Areas_Type,Start_Date_Day,Start_Date_Month,Start_Date_Year,End_Date_Day,End_Date_Month,End_Date_Year,Num_Min,Num_Max,Num_Approx
+asLOpCW,['Kenya'],[['KEN']],['administrative:country'],,,2020.0,,,2020.0,100001.0,200001.0,1
+asLOpCW,['Burundi'],[['BDI']],['administrative:country'],,,2020.0,,,2020.0,280.0,280.0,0
+asLOpCW,['Uganda'],[['UGA']],['administrative:country'],,,2020.0,,,2020.0,4000.0,6000.0,1
+asLOpCW,['Democratic Republic of the Congo'],[['COD']],['administrative:country'],,4.0,2016.0,,4.0,2017.0,64000.0,64000.0,0
+yP9IY0I,['Democratic Republic of the Congo'],[['COD']],['administrative:country'],12.0,12.0,2022.0,13.0,12.0,2022.0,38001.0,39001.0,1
+lUuROcE,['Rwanda'],[['RWA']],['administrative:country'],,,2018.0,,,2018.0,10001.0,20001.0,1
+lUuROcE,['Kenya'],[['KEN']],['administrative:country'],,,2018.0,,,2018.0,293290.0,293290.0,1
+lUuROcE,['Burundi'],[['BDI']],['administrative:country'],,,2018.0,,,2018.0,27529.0,27529.0,1
+chZmoFg,['Tanzania'],[['TZA']],['administrative:country'],,,2016.0,,,2016.0,13933.0,13933.0,0
+eSbCOXU,['Kenya'],[['KEN']],['administrative:country'],18.0,4.0,2024.0,,,,300000.0,300000.0,0
+eSbCOXU,['Tanzania'],[['TZA']],['administrative:country'],18.0,4.0,2024.0,,,,210000.0,210000.0,0
+O5GfvAR,['Democratic Republic of the Congo'],[['COD']],['administrative:country'],22.0,2.0,2022.0,16.0,3.0,2022.0,0.0,0.0,1
+a2524F6,['Uganda'],[['UGA']],['administrative:country'],1.0,3.0,2010.0,,,,6086.0,7086.0,1
+asLOpCW,['Tanzania'],[['TZA']],['administrative:country'],,,2020.0,,,2020.0,2701.0,2801.0,1

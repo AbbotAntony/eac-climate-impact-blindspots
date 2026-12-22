@@ -1,0 +1,23 @@
+Event_ID,Administrative_Areas_Norm,Administrative_Areas_GID,Administrative_Areas_Type,Start_Date_Day,Start_Date_Month,Start_Date_Year,End_Date_Day,End_Date_Month,End_Date_Year,Num_Min,Num_Max,Num_Approx
+chZmoFg,['Tanzania'],[['TZA']],['administrative:country'],,,2016.0,,,2016.0,13.0,13.0,0
+a2524F6,['Uganda'],[['UGA']],['administrative:country'],1.0,3.0,2010.0,,,,101.0,201.0,1
+yP9IY0I,['Democratic Republic of the Congo'],[['COD']],['administrative:country'],12.0,12.0,2022.0,13.0,12.0,2022.0,169.0,169.0,0
+eSbCOXU,['Tanzania'],[['TZA']],['administrative:country'],18.0,4.0,2024.0,,,,161.0,161.0,0
+8zmte7i,['Democratic Republic of the Congo'],[['COD']],['administrative:country'],,,2022.0,,,2022.0,169.0,169.0,0
+asLOpCW,['Democratic Republic of the Congo'],[['COD']],['administrative:country'],,,2020.0,,,2020.0,44.0,44.0,0
+asLOpCW,['Uganda'],[['UGA']],['administrative:country'],,,2020.0,,,2020.0,15.0,15.0,1
+asLOpCW,['Burundi'],[['BDI']],['administrative:country'],,,2020.0,,,2020.0,1.0,1.0,0
+asLOpCW,['Tanzania'],[['TZA']],['administrative:country'],,,2020.0,,,2020.0,2.0,2.0,0
+O5GfvAR,['Democratic Republic of the Congo'],[['COD']],['administrative:country'],22.0,2.0,2022.0,16.0,3.0,2022.0,16.0,16.0,0
+lUuROcE,['Rwanda'],[['RWA']],['administrative:country'],,,2018.0,,,2018.0,200.0,300.0,1
+lUuROcE,['Kenya'],[['KEN']],['administrative:country'],,,2018.0,,,2018.0,186.0,187.0,1
+lUuROcE,['Burundi'],[['BDI']],['administrative:country'],,,2018.0,,,2018.0,7.0,7.0,0
+lUuROcE,['Uganda'],[['UGA']],['administrative:country'],,,2018.0,,,2018.0,45.0,45.0,0
+RTCraNM,['Kenya'],[['KEN']],['administrative:country'],,,1800.0,,,,0.0,0.0,1
+eSbCOXU,['Kenya'],[['KEN']],['administrative:country'],18.0,4.0,2024.0,,,,300.0,300.0,0
+8zmte7i,['Rwanda'],[['RWA']],['administrative:country'],,,2022.0,,,2022.0,15.0,15.0,0
+8zmte7i,['Tanzania'],[['TZA']],['administrative:country'],,,2022.0,,,2022.0,5.0,5.0,0
+8zmte7i,['Uganda'],[['UGA']],['administrative:country'],,,2022.0,,,2022.0,39.0,39.0,0
+HBVPVdI,['Tanzania'],[['TZA']],['administrative:country'],4.0,3.0,2015.0,,,,50.0,60.0,1
+asLOpCW,['Kenya'],[['KEN']],['administrative:country'],,,2020.0,,,2020.0,237.0,237.0,0
+asLOpCW,['Rwanda'],[['RWA']],['administrative:country'],,,2020.0,,,2020.0,97.0,97.0,0

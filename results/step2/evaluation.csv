@@ -1,0 +1,4 @@
+method,test country,TP,FP,FN,precision,recall,F1
+Our score (threshold from Kenya),TZA,21,6,5,0.78,0.81,0.79
+Wikimpacts rule (exact year-month),TZA,1,2,25,0.33,0.04,0.07
+"ROUGE rule (same year, closest date)",TZA,15,5,11,0.75,0.58,0.65

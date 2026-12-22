@@ -1,0 +1,10 @@
+Event_ID,Administrative_Areas_Norm,Administrative_Areas_GID,Administrative_Areas_Type,Start_Date_Day,Start_Date_Month,Start_Date_Year,End_Date_Day,End_Date_Month,End_Date_Year,Num_Min,Num_Max,Num_Approx
+chZmoFg,['Tanzania'],[['TZA']],['administrative:country'],,,2016.0,,,2016.0,13933.0,13933.0,0
+lUuROcE,['Kenya'],[['KEN']],['administrative:country'],,3.0,2018.0,,5.0,2018.0,283290.0,283290.0,0
+asLOpCW,['Kenya'],[['KEN']],['administrative:country'],,,2020.0,,,2020.0,100001.0,200001.0,1
+asLOpCW,['Burundi'],[['BDI']],['administrative:country'],,,2020.0,,,2020.0,280.0,280.0,0
+asLOpCW,['Uganda'],[['UGA']],['administrative:country'],,,2020.0,,,2020.0,8301.0,10401.0,1
+HBVPVdI,['Tanzania'],[['TZA']],['administrative:country'],4.0,3.0,2015.0,,,,3500.0,3500.0,0
+eSbCOXU,['Kenya'],[['KEN']],['administrative:country'],18.0,4.0,2024.0,,,,300000.0,300000.0,0
+eSbCOXU,['Tanzania'],[['TZA']],['administrative:country'],18.0,4.0,2024.0,,,,210000.0,210000.0,0
+8zmte7i,['Kenya'],[['KEN']],['administrative:country'],,,2022.0,,,2022.0,0.0,0.0,0

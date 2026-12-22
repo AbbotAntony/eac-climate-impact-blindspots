@@ -1,0 +1,12 @@
+hazard,EM-DAT,ROUGE,Wikimpacts,All
+drought,9,6,0,15
+earthquake,2,1,0,3
+epidemic,34,1,0,35
+extreme_temperature,0,1,0,1
+flood,121,45,13,179
+landslide,26,3,0,29
+other,3,0,0,3
+storm,11,3,12,26
+volcanic,2,3,0,5
+wildfire,1,0,0,1
+All,209,63,25,297

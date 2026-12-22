@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy
+openpyxl
+scipy
+geopandas
+matplotlib
+statsmodels
+jupyter
+QGIS
